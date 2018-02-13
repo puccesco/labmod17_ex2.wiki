@@ -29,3 +29,12 @@
 - Selezionare il Border che andrà a creare la filettatura della vite e, ancora con il comando **Scale** attivato, scalare verso l'esterno lungo gli assi xy. Questo per dare più volume alla filettatura
 - Sempre con il Border selezionato, applicare nella voce **Crease** un valore equivalente ad **1**, ovvero la massima spigolosità che può assumere il modello, nella parte selezionata, una volta attivato l'algoritmo di suddivisione.
  ![](https://raw.githubusercontent.com/puccesco/labmod17_ex2/master/img/tutorial/11.png)
+- Applicare il solito procedimento adottato nella parte inferiore della vite, anche per la parte superiore.
+- A questo punto con l'aiuto dei comandi **Scale** e **Move** modellare la "testa" della vite
+![](https://raw.githubusercontent.com/puccesco/labmod17_ex2/master/img/tutorial/12.png)
+- Arrivati nella situazione come da immagine, selezionare i 4 **Vertex** interessati (dei 12 inizialmente creati con la Spring) e con il comando **Scale** "stringerli" verso l'interno fino a quando non si raggiunge il corretto posizionamento
+![](https://raw.githubusercontent.com/puccesco/labmod17_ex2/master/img/tutorial/13.png)
+- A questo punto con il tasto **Shift** premuto trascinare il Border della croce appena formatasi e chiudere il tutto con il comando **Cap**
+![](https://raw.githubusercontent.com/puccesco/labmod17_ex2/master/img/tutorial/14.png)
+- Questo sarà il risultato finale della vite, applicandogli un algoritmo di suddivisione (**Turbosmooth**) a **3** livelli di iterazione
+![](https://raw.githubusercontent.com/puccesco/labmod17_ex2/master/img/tutorial/15.png)
