@@ -36,5 +36,6 @@
 ![](https://raw.githubusercontent.com/puccesco/labmod17_ex2/master/img/tutorial/13.png)
 - A questo punto con il tasto **Shift** premuto trascinare il Border della croce appena formatasi e chiudere il tutto con il comando **Cap**
 ![](https://raw.githubusercontent.com/puccesco/labmod17_ex2/master/img/tutorial/14.png)
+## Fine della modellazione
 - Questo sarà il risultato finale della vite, applicandogli un algoritmo di suddivisione (**Turbosmooth**) a **3** livelli di iterazione
 ![](https://raw.githubusercontent.com/puccesco/labmod17_ex2/master/img/tutorial/15.png)
